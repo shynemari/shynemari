@@ -1,42 +1,19 @@
-  ### I'm ✨ Shyne ✨  :shipit:  
+# Hi, I'm Shyne 👋
 
+Engineer with 15+ years building and running production systems. Co-founder and CTO of Ailalay, where I own the AWS infrastructure, CI/CD and reliability of VentaHub, a multi-tenant financial SaaS.
 
-Senior Full Stack Engineer and Cloud-Native Architect with 14 years of experience building scalable SaaS platforms and distributed systems.
+## What I work with
 
-## What I Do
+- **AWS:** EC2, RDS PostgreSQL, Lambda, CloudFront, S3, VPC, IAM, CloudWatch, Bedrock
+- **Infra & CI/CD:** Docker, GitHub Actions, Nginx, Terraform
+- **Observability:** Datadog, CloudWatch, Grafana
+- **Languages & data:** Node.js / TypeScript, Python, PostgreSQL, MongoDB
+- **AI:** Claude API and Claude Code for automating engineering work
 
-I focus on designing and shipping production-grade systems with strong foundations in:
+## Currently building
 
-- Microservices and multi-tenant architecture  
-- Cloud infrastructure across AWS and Azure  
-- Kubernetes and containerized deployments  
-- CI/CD automation and DevOps workflows  
-- Secure API design and system integration  
-- Performance, scalability, and operational reliability  
+- An AI automation platform for Philippine SMEs
+- AI workflows that automate repetitive engineering and ops work
+- Terraform infrastructure on AWS: ECS Fargate, RDS and Datadog
 
-I have led technical architecture decisions as a CTO and enjoy building pragmatic solutions that solve real business problems.
-
-## Currently Exploring
-
-- Cloud-native system design  
-- Event-driven architecture  
-- AI-assisted workflow systems  
-
----
-Open to remote senior engineering and architecture roles.
-
-![](https://komarev.com/ghpvc/?username=shynemari&color=green)
-<!--
-**shynemari/shynemari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to remote infrastructure, platform and senior engineering roles.
